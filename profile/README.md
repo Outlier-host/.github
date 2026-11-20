@@ -1,6 +1,6 @@
 # Outlier
 
-Local AI on your Mac. No API token caps from Outlier. Free Nano + Lite, $20/mo Pro gets you the full stack, $200 once for lifetime Founders.
+Local AI on your Mac. No API token caps from Outlier. Free Nano + Lite. Pro unlocks every model, paid once with no subscription. Black Friday sale: $16.99 once, 31% off our November price of $24.50, through December 2. Then $39.
 
 [outlier.host](https://outlier.host?utm_source=hf&utm_medium=org_card&utm_campaign=org_card_day35) · [Download Mac app](https://github.com/Outlier-host/outlier-app-releases/releases/latest/download/Outlier.dmg)
 
@@ -28,4 +28,4 @@ The V3.2 family (10B / 40B / 70B / 150B) on this org are research artifacts from
 
 ## Built by
 
-Matt Kerr · Kerr & Company LLC · Grand Rapids, MI · matt@outlier.host
+Matthew Kerr · Kerr & Company LLC · Grand Rapids, MI · matt@outlier.host
