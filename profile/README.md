@@ -1,31 +1,24 @@
 # Outlier
 
-Local AI on your Mac. No API token caps from Outlier. Free Nano + Lite. Pro unlocks every model, paid once with no subscription. Black Friday sale: $16.99 once through December 2. Then $39.
+**AI without the data center.** Outlier runs open AI models on your own Mac or Windows PC. Nano and Lite are free, with no account.
 
-[outlier.host](https://outlier.host?utm_source=hf&utm_medium=org_card&utm_campaign=org_card_day35) · [Download Mac app](https://github.com/Outlier-host/outlier-app-releases/releases/latest/download/Outlier.dmg)
+**Outlier Pro: 50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** One payment, up to 3 computers, no subscription.
 
-## Shipping tiers (v1.8)
+[outlier.host](https://outlier.host/?utm_source=github) · [Download for Mac or Windows](https://outlier.host/download/?utm_source=github) · [Models on Hugging Face](https://huggingface.co/Outlier-Ai)
 
-| Tier | Plan | Disk | Min RAM |
+## Models in the app
+
+| Model | Plan | Download | Least memory |
 |------|------|------|---------|
-| Outlier Nano (Qwen3.5-4B, MLX 4-bit) | Free | 2.37 GB | 6 GB |
-| Outlier Lite (Qwen3.5-9B, MLX 4-bit) | Free | 5.04 GB | 12 GB |
-| Outlier Quick (Gemma-4-26B-A4B) | Pro | 15.61 GB | 16 GB |
-| Outlier Core (Qwen3.6-27B) | Pro | 15.13 GB | 24 GB |
-| Outlier Code (Core weights, code config) | Pro | 15.13 GB | 24 GB |
-| Outlier Plus (Qwen3.5-397B-A17B, paged) | Pro | 209 GB | 32 GB (64 GB recommended) |
-| Outlier Vision (Qwen3.6-35B-A3B) | Pro | 19.0 GB | 24 GB |
+| Nano (Qwen3.5-4B) | Free | 2.37 GB | 6 GB |
+| Lite (Qwen3.5-9B) | Free | 5.04 GB | 12 GB |
+| Quick (Gemma 4 26B) | Pro, Mac | 15.61 GB | 16 GB, better with 24 |
+| Core (Qwen3.6-27B) | Pro, Mac | 15.13 GB | 24 GB |
+| Vision 3.8 (Qwen3.8-27B, reads images) | Pro, Mac | 15.5 GB | 24 GB |
+| Plus (Qwen3.5-397B) | Pro, Mac | 209 GB | 64 GB, better with 128 |
 
-Verified benchmarks live on outlier.host (with source files, exact commands, sample size, and standard error per measurement).
+Benchmarks, with how each was run: [outlier.host/data](https://outlier.host/data/?utm_source=github).
 
-## Patents
+Mac: M1 or newer, macOS 15 or later. Windows: 10 22H2 or 11, 64-bit x86 with AVX2.
 
-Three U.S. provisional applications filed April 2026, covering ternary Mixture-of-Experts inference, paged expert routing on consumer hardware, and zero-delta initialization with residual error correction. Total filing cost $195. 12-month conversion clock per application.
-
-## Research artifacts
-
-The V3.2 family (10B / 40B / 70B / 150B) on this org are research artifacts from the training pipeline that shipped in v1.8. They are not the shipping product — the shipping product is the Mac app at outlier.host. The earlier Outlier-10B, Outlier-10B-V2, and Outlier-40B repos are preserved for continuity and download-history value.
-
-## Built by
-
-Matthew Kerr · Kerr & Company LLC · Grand Rapids, MI · matt@outlier.host
+Built by Matthew Kerr, Kerr & Company LLC, Grand Rapids, Michigan.
